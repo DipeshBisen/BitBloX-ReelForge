@@ -13,7 +13,7 @@
   <a href="../../releases/latest"><b>⬇️ Download for Windows</b></a>
 </p>
 
-![BitBloX ReelForge](screenshot.jpg)
+![BitBloX ReelForge](My_crop_app.png)
 
 ## What it does
 
